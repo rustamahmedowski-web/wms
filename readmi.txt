@@ -1,0 +1,16 @@
+❓ Как дальше жить
+Если ты изменишь models/item.py (например, добавишь поле):
+
+alembic revision --autogenerate -m "added description to item"
+
+alembic upgrade head
+
+✅ Что у тебя уже есть:
+📦 Backend на FastAPI + PostgreSQL
+
+⚙️ Миграции через Alembic
+
+🌐 Frontend на React (TypeScript), подключён к API
+
+🔄 Рабочее взаимодействие: React получает данные с сервера
+
